@@ -1,0 +1,50 @@
+h1{
+    font-family: Cursive;
+    font-size: 20px;
+    font-weight: bold;
+    color: darkblue;
+    text-align: center;
+    text-decoration: double underline;
+}
+body{
+    background-color: aquamarine;
+
+}
+.text{
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    font-size: 16px;
+    color: black;
+    line-height: 1.5;
+    text-align: justify;
+    letter-spacing: 1px;
+}
+.text1{
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: darkgreen;
+    line-height: 1.8;
+    text-align: left;
+    text-transform: none;
+    background-color: lightyellow;
+}
+#text2{
+    font-family: 'Courier New', monospace;
+    font-style: italic;
+    font-size: 20px;
+    color: darkred;
+    font-weight: bold;
+    line-height: 1.6;
+    text-align: center;
+}
+.text3{
+    font-family: 'Verdana', sans-serif;
+    font-style: italic;
+    font-size: 22px;
+    background-image: linear-gradient(to top, red, orange);
+    color: lightblue;
+    line-height: 1.4;
+    text-align: center;
+    text-transform: uppercase;
+}
