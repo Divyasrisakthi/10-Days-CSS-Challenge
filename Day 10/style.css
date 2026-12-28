@@ -1,0 +1,56 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+}
+
+.portfolio {
+    width: 350px;
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 50px auto;
+    border: 2px solid gold;
+    border-radius: 15px;
+}
+
+.portfolio img {
+    width: 150px;
+    height: 150px;
+    /*border-radius: 50%;*/
+}
+
+.portfolio h2 {
+    color: brown;
+}
+
+.portfolio p {
+    color: black;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: green;
+    transform: scale(1.1);
+}
+@media (max-width: 500px) {
+    .portfolio {
+        width: 80%;
+        margin: 30px auto;
+    }
+}
