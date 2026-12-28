@@ -1,0 +1,27 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+.ball {
+    width: 80px;
+    height: 80px;
+    background-color: blue;
+    border-radius: 50%;
+    margin: 100px auto;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(150px);
+    }
+}
