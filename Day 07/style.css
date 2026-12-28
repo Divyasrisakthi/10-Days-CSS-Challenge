@@ -6,15 +6,42 @@ h1{
     text-decoration:double underline;
     color: white;
 }
-.gallery img{
-    width: 280px;
-    height: 230px;
-    padding: 10px;
-    margin: 30px;
+.buttons{
+    text-align : center;
+}
+button {
+    padding: 12px 25px;
+    margin: 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+.color {
+    background-color: blue;
+    color: white;
     transition: 0.3s;
 }
-.gallery img:hover{
-      transform: scale(1.1);
-      border: 3px solid gold;
 
+.color:hover {
+    background-color: green;
+}
+.rotate {
+    background-color: brown;
+    color: white;
+    transition: 0.3s;
+}
+
+.rotate:hover {
+    transform: rotate(5deg);
+    background-color: darkblue;
+}
+.scale {
+    background-color: purple;
+    color: white;
+    transition: 0.3s;
+}
+
+.scale:hover {
+    transform: scale(1.1);
+    background-color: yellow;
 }
