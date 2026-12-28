@@ -1,0 +1,30 @@
+body{
+    background-color:blanchedalmond;
+}
+h1{
+    text-align: center;
+    font-family:Blackadder ITC;
+}
+.profile{
+    width: 450px;
+    height: 400px;
+    background-color: navy;
+    margin:50px auto;
+    border-radius: 20px;
+    border-color: maroon;
+}
+.profile img{
+    width: 220px;
+    height: 220px;
+    margin:  25px 100px ;
+    border-radius: 15px;
+
+}
+h2{
+    color: white;
+    text-align:center;
+}
+p{
+    color: white;
+    text-align: center;
+}
