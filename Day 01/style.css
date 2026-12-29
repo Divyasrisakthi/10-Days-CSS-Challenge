@@ -10,15 +10,6 @@ body{
     background-color: aquamarine;
 
 }
-.text{
-    font-family: Arial, sans-serif;
-    font-style: italic;
-    font-size: 16px;
-    color: black;
-    line-height: 1.5;
-    text-align: justify;
-    letter-spacing: 1px;
-}
 .text1{
     font-family: 'Times New Roman', serif;
     font-style: italic;
@@ -43,8 +34,18 @@ body{
     font-style: italic;
     font-size: 22px;
     background-image: linear-gradient(to top, red, orange);
-    color: lightblue;
+    color: grey;
     line-height: 1.4;
     text-align: center;
     text-transform: uppercase;
+}
+.link{
+    text-align: center;
+}
+.link a{
+    text-decoration: none;
+    color: green;
+    font-style:bold;
+    font-size: 30px;
+
 }
