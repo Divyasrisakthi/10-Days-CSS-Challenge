@@ -42,15 +42,15 @@ Built a personal portfolio section featuring a profile picture, name, short desc
 
 Explore my daily projects:
 
-- **Day 1 – CSS Basics:** [View Live Project](https://comforting-syrniki-88e0ad.netlify.app)
-- **Day 2 – The Box Model:** [View Live Project](https://tranquil-tanuki-45bce8.netlify.app)
-- **Day 3 – Flexbox Fun:** [View Live Project](https://eloquent-selkie-981585.netlify.app)
-- **Day 4 – Grid Layout:** [View Live Project](https://poetic-bienenstitch-30f7ea.netlify.app)
-- **Day 5 – Hover & Transition Effects:** [View Live Project](https://zesty-syrniki-b7dae6.netlify.app)
-- **Day 6 – CSS Positioning:** [View Live Project](https://serene-ganache-4e5526.netlify.app)
-- **Day 7 – Pseudo-classes & Pseudo-elements:** [View Live Project](https://preeminent-dieffenbachia-56fc17.netlify.app)
-- **Day 8 – Responsive Design:** [View Live Project](https://willowy-tarsier-c0e618.netlify.app)
-- **Day 9 – CSS Animations:** [View Live Project](https://timely-swan-e92d8c.netlify.app)
+- **Day 1 – CSS Basics:** (https://comforting-syrniki-88e0ad.netlify.app)
+- **Day 2 – The Box Model:** (https://tranquil-tanuki-45bce8.netlify.app)
+- **Day 3 – Flexbox Fun:** (https://eloquent-selkie-981585.netlify.app)
+- **Day 4 – Grid Layout:** (https://poetic-bienenstitch-30f7ea.netlify.app)
+- **Day 5 – Hover & Transition Effects:** (https://zesty-syrniki-b7dae6.netlify.app)
+- **Day 6 – CSS Positioning:** (https://serene-ganache-4e5526.netlify.app)
+- **Day 7 – Pseudo-classes & Pseudo-elements:** (https://preeminent-dieffenbachia-56fc17.netlify.app)
+- **Day 8 – Responsive Design:** (https://willowy-tarsier-c0e618.netlify.app)
+- **Day 9 – CSS Animations:** (https://timely-swan-e92d8c.netlify.app)
 - **Day 10 – Portfolio Section:** (https://calm-trifle-4d00b9.netlify.app)
 
 ## 🛠️ Technologies Used
