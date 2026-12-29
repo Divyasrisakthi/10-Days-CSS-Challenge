@@ -23,8 +23,3 @@ h1{
     width: 80%;
 
 }
-.photos img:hover{
-    border:3px solid black;
-    transform: scale(1.05);
-    transition: 0.3s;
-}
