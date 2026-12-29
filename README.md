@@ -51,7 +51,7 @@ Explore my daily projects:
 - **Day 7 – Pseudo-classes & Pseudo-elements:** [View Live Project](https://preeminent-dieffenbachia-56fc17.netlify.app)
 - **Day 8 – Responsive Design:** [View Live Project](https://willowy-tarsier-c0e618.netlify.app)
 - **Day 9 – CSS Animations:** [View Live Project](https://timely-swan-e92d8c.netlify.app)
-- **Day 10 – Portfolio Section:** [View Live Project](day10:https://calm-trifle-4d00b9.netlify.app)
+- **Day 10 – Portfolio Section:** (https://calm-trifle-4d00b9.netlify.app)
 
 ## 🛠️ Technologies Used
 
